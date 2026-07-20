@@ -1,0 +1,18 @@
+lidar_okuyucu_node:
+  ros__parameters:
+    scan_topic: "/ironborn/lidar/scan"
+    min_mesafe: 0.55
+    max_mesafe: 25.0
+    tehlike_esigi: 1.5
+    uyari_esigi: 3.0
+    min_kume_boyutu: 2
+    kume_esigi: 0.30
+    temporal_pencere: 3
+    cost_map_kayit: true
+    parkur_modu: 1
+    
+    duba_boyutlari:
+      kenar_min_m: 0.15
+      kenar_max_m: 0.40
+      hedef_min_m: 0.40
+      hedef_max_m: 0.65

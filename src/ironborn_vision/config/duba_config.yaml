@@ -1,0 +1,21 @@
+turuncu_kenar:
+  ral_kodu: "RAL 2003"
+  sim_hsv:
+    lower: [10, 180, 120]
+    upper: [18, 255, 255]
+  real_hsv:
+    lower: [8, 150, 100]
+    upper: [20, 255, 255]
+  min_alan: 300
+  gercek_cap_m: 0.30
+
+sari_engel:
+  ral_kodu: "RAL 1026"
+  sim_hsv:
+    lower: [25, 200, 150]
+    upper: [30, 255, 255]
+  real_hsv:
+    lower: [22, 150, 100]
+    upper: [32, 255, 255]
+  min_alan: 200
+  gercek_cap_m: 0.30

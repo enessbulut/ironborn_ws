@@ -1,0 +1,31 @@
+kilitlenme:
+  buffer_boyutu: 15
+  kilit_esigi: 0.80
+  min_tespit: 8
+
+plaka_renkleri:
+  kirmizi:
+    sim_hsv:
+      lower: [0, 150, 100]
+      upper: [10, 255, 255]
+    real_hsv:
+      lower: [0, 120, 70]
+      upper: [10, 255, 255]
+  yesil:
+    sim_hsv:
+      lower: [50, 150, 100]
+      upper: [80, 255, 255]
+    real_hsv:
+      lower: [36, 80, 40]
+      upper: [86, 255, 255]
+  siyah:
+    sim_hsv:
+      lower: [0, 0, 0]
+      upper: [180, 60, 60]
+    real_hsv:
+      lower: [0, 0, 0]
+      upper: [180, 255, 50]
+
+udp:
+  ip: "127.0.0.1"
+  port: 5005

@@ -1,0 +1,20 @@
+# ROS2 colcon derleme çıktıları (yeniden üretilebilir)
+/build/
+/install/
+/log/
+/logs/
+
+# Çalışma zamanı çıktıları (çok büyük, kaynak kod değil)
+/data/
+/recordings/
+
+# Bilinen bug artığı: ExecuteProcess '~' genişletme sorunu (tam_sistem.launch.py yorumuna bkz.)
+/~/
+
+# Python
+__pycache__/
+*.pyc
+
+# Editöre özel, makineye bağlı ayarlar
+.vscode/
+.claude/

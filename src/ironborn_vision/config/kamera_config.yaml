@@ -1,0 +1,19 @@
+on_kamera:
+  topic: "/ironborn/camera/image_raw"
+  genislik: 1280
+  yukseklik: 720
+  fps: 30
+  focal_length: 500.0
+
+ust_kamera:
+  topic: "/ironborn/camera2/image_raw"
+  genislik: 640
+  yukseklik: 480
+  fps: 15
+  focal_length: 400.0
+
+kayit:
+  fps: 30
+  genislik: 640
+  yukseklik: 480
+  klasor: "~/ironborn_ws/recordings"
